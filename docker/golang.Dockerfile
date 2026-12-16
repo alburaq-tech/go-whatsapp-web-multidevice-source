@@ -1,7 +1,7 @@
 ############################
 # STEP 1 build executable binary
 ############################
-FROM golang:1.26.11-alpine3.23 AS builder
+FROM golang:1.26.12-alpine3.24 AS builder
 RUN apk update && apk add --no-cache gcc musl-dev gcompat
 WORKDIR /whatsapp
 
@@ -16,7 +16,7 @@ RUN go build -ldflags="-w -s" -o /app/whatsapp
 #############################
 ## STEP 2 build a smaller image
 #############################
-FROM alpine:3.23
+FROM alpine:3.24
 # apk upgrade: take patched Alpine packages even when older layers are cached
 RUN apk upgrade --no-cache && apk add --no-cache ffmpeg libwebp-tools poppler-utils tzdata su-exec
 
