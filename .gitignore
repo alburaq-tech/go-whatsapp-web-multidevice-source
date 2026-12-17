@@ -50,3 +50,6 @@ docker-compose.override.yml
 
 # WhatsApp session backups from make backup-storages (never commit)
 storages.bak-*/
+
+# go test artifact (fixture data)
+src/infrastructure/whatsapp/logs/
