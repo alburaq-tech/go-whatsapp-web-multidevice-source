@@ -1,10 +1,9 @@
 services:
   whatsapp_go:
     logging:
-      driver: "json-file"
+      driver: "journald"
       options:
-        max-size: "200k"
-        max-file: "10"
+        tag: "gowa-{{.Name}}"
     build:
       context: .
       dockerfile: ./docker/golang.Dockerfile
