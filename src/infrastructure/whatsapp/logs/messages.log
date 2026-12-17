@@ -1,3 +1,0 @@
-{"device_id":"","from":"628111111111@s.whatsapp.net","is_from_me":false,"level":"info","message_id":"reaction-event-1","msg":"message","time":"2026-12-17T03:25:58+07:00","timestamp":"2026-05-16T08:00:00Z","to":"628123456789@s.whatsapp.net","type":"reaction"}
-{"device_id":"","from":"","is_from_me":false,"level":"info","message_id":"POLL-HANDLER-1","msg":"message","time":"2026-12-17T03:25:58+07:00","timestamp":"2026-08-26T10:00:00Z","to":"120363000000@g.us","type":"text"}
-{"device_id":"","from":"62811\n999@s.whatsapp.net","is_from_me":false,"level":"info","message_id":"log-newline-1\nINFO forged-id","msg":"message","text":"body\u2028INFO forged-body\u2029","time":"2026-12-17T03:25:58+07:00","timestamp":"2026-05-16T08:00:00Z","to":"status@broadcast","type":"text"}
